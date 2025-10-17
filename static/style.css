@@ -1,0 +1,128 @@
+:root {
+    --bg: #F4F6F5;
+    --white: #FFFFFF;
+    --text: #1E293B;
+    --green: #2E7D32;
+    --green-dark: #1B5E20;
+    --yellow: #A16207;
+    --yellow-dark: #854D0E;
+    --gray: #CBD5E1;
+    --shadow: rgba(0, 0, 0, 0.08);
+}
+
+/* Base */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    max-width: 480px;
+    margin: 80px auto;
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: 0 4px 12px var(--shadow);
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+/* Flash Messages */
+.messages {
+    margin-bottom: 10px;
+}
+.alert {
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    color: var(--white);
+    font-size: 0.95em;
+}
+.alert.success { background-color: var(--green); }
+.alert.error { background-color: #DC2626; }
+.alert.info { background-color: #3B82F6; }
+.alert.warning { background-color: var(--yellow); }
+
+/* Form */
+.task-form {
+    display: flex;
+    gap: 8px;
+}
+.task-form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid var(--gray);
+    border-radius: 8px;
+    font-size: 1em;
+}
+.task-form button {
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.task-form button:hover {
+    background-color: var(--green-dark);
+}
+
+/* Tasks */
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+.task-list li {
+    background-color: #F9FAFB;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 4px var(--shadow);
+}
+.task-list li span {
+    color: var(--text);
+}
+.task-list li .delete {
+    color: #DC2626;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+.task-list li .delete:hover {
+    color: #991B1B;
+}
+
+/* Clear Button */
+.clear-btn {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: var(--white);
+    background-color: var(--yellow);
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+.clear-btn:hover {
+    background-color: var(--yellow-dark);
+}
+
+/* Empty Text */
+.empty {
+    text-align: center;
+    color: #475569;
+    margin-top: 20px;
+}
